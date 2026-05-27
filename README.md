@@ -3,7 +3,6 @@
 Reverse bits of a given 32 bits signed integer.
 
  
-
 Example 1:
 
 Input: n = 43261596
